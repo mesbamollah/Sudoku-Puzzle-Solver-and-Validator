@@ -1,0 +1,14 @@
+PROJECT TITLE:
+Sudoku Puzzle Solver and Validator
+
+STUDENT NAME:
+MESBA UDDIN MOLLAH
+
+ROLL NO:
+12130825043
+
+INSTITUTION:
+TECHNO BENGAL INSTITUTE OF TECHNOLOGY
+
+GITHUB REPOSITORY:
+https://github.com/mesbamollah/Sudoku-Puzzle-Solver-and-Validator
