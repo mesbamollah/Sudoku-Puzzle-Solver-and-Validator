@@ -1,0 +1,37 @@
+-> PYTHON DEPENDENCIES AND REQUIREMENTS
+
+The Sudoku Puzzle Solver and Validator is developed using Python 3. The application relies on Python's built-in programming features and does not require any third-party packages or external libraries.
+
+The project uses basic Python functionalities such as lists, functions, loops, conditional statements and recursion to perform Sudoku validation and solving operations.
+
+-> Key Requirements
+
+1. **Python Installation:** Python 3 must be installed on the system.
+2. **Standard Library:** The application uses Python's built-in functionalities.
+3. **No External Packages:** No third-party packages are required.
+4. **Code Editor:** Visual Studio Code or any Python-compatible editor can be used.
+5. **Terminal:** A command-line terminal is required to execute the program.
+6. **Operating System:** Windows, Linux or macOS with compatible Python support.
+
+-> Installation Requirements
+
+No additional package installation is required. After installing Python 3, the application can be executed directly through the terminal.
+
+**Execution Command:**
+
+```bash
+python main.py
+```
+
+-> Advantages
+
+- Simple installation and configuration.
+- No external package dependencies.
+- Reduced compatibility issues.
+- Lightweight development environment.
+- Easy execution and portability.
+- Improved project maintainability.
+
+-> Conclusion
+
+The project requires only a compatible Python 3 installation and a suitable code editor or terminal. Since no third-party packages are required, the application is lightweight, easy to configure and suitable for a basic academic mini-project.
